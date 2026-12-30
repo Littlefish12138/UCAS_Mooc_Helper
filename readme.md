@@ -4,6 +4,22 @@
 
 ---
 
+## 重要提醒
+
+2026-2027 秋季学期军事理论慕课的前端 UI 变化。旧版选择器不能完全适配新版。由于缺乏测试环境，本人暂时没法适配。如果您仍然想要使用，您需要将视频页面的 URL 中的参数 `&mooc2=1` 改为 `&mooc2=0` 以重新显示旧版 UI。
+
+示例：将课程视频页面的 URL 从
+
+`https://mooc.mooc.ucas.edu.cn/mooc-ans/mycourse/studentstudy?chapterId=1&courseId=1&clazzid=1&cpi=1&enc=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&mooc2=1&hidetype=0&openc=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`
+
+改为
+
+`https://mooc.mooc.ucas.edu.cn/mooc-ans/mycourse/studentstudy?chapterId=1&courseId=1&clazzid=1&cpi=1&enc=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&mooc2=0&hidetype=0&openc=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`
+
+您仍然可以参考 `_course/` 下的答案。
+
+---
+
 ## 组成与实现
 
 ### 主要代码功能
